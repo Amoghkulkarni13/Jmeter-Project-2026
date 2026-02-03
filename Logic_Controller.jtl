@@ -1,0 +1,18 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1767425041343,920,HTTP Request-1,200,OK,Thread Group 1-1,text,true,,21455,117,1,1,http://www.google.com/,856,0,115
+1767425042267,490,HTTP Request-2,200,OK,Thread Group 1-1,text,true,,216,121,1,1,http://www.wikipdedia.org/,489,0,223
+1767425042757,587,HTTP Request-1,200,OK,Thread Group 1-1,text,true,,21378,117,1,1,http://www.google.com/,521,0,0
+1767425043344,62,HTTP Request-2,200,OK,Thread Group 1-1,text,true,,216,121,1,1,http://www.wikipdedia.org/,61,0,0
+1767425225383,850,HTTP Request-1,200,OK,Thread Group 1-1,text,true,,21298,117,1,1,http://www.google.com/,743,0,125
+1767425226235,142,HTTP Request-2,200,OK,Thread Group 1-1,text,true,,216,121,1,1,http://www.wikipdedia.org/,142,0,51
+1767425226379,2280,HTTP Request need to excute only once,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (www.ggogle.com),Thread Group 1-1,text,false,,2521,0,1,1,http://www.ggogle.com/,0,0,2279
+1767425228660,903,HTTP Request-1,200,OK,Thread Group 1-1,text,true,,21402,117,1,1,http://www.google.com/,839,0,0
+1767425229563,64,HTTP Request-2,200,OK,Thread Group 1-1,text,true,,216,121,1,1,http://www.wikipdedia.org/,64,0,0
+1767425229627,1,HTTP Request need to excute only once,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: www.ggogle.com,Thread Group 1-1,text,false,,2235,0,1,1,http://www.ggogle.com/,0,0,1
+1767425309178,635,HTTP Request-1,200,OK,Thread Group 1-1,text,true,,21384,117,1,1,http://www.google.com/,554,0,76
+1767425309814,149,HTTP Request-2,200,OK,Thread Group 1-1,text,true,,216,121,1,1,http://www.wikipdedia.org/,149,0,54
+1767425309964,1561,HTTP Request need to excute only once,200,OK,Thread Group 1-1,text,true,,22084,233,1,1,https://www.google.com/,704,0,547
+1767425309964,704,HTTP Request need to excute only once-0,301,Moved Permanently,Thread Group 1-1,text,true,,586,116,1,1,http://www.gogle.com/,704,0,547
+1767425310674,851,HTTP Request need to excute only once-1,200,OK,Thread Group 1-1,text,true,,21498,117,1,1,https://www.google.com/,779,0,207
+1767425311526,577,HTTP Request-1,200,OK,Thread Group 1-1,text,true,,21366,117,1,1,http://www.google.com/,524,0,0
+1767425312104,71,HTTP Request-2,200,OK,Thread Group 1-1,text,true,,216,121,1,1,http://www.wikipdedia.org/,71,0,0
